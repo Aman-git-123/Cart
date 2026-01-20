@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myntra Bag</title>
+    <style>
+    #btn1{
+      background-color: rgb(129, 238, 101);
+      border-radius: 14px; 
+      border: none; 
+      height: 33px; 
+      width: 100px; 
+    }
+    #btn2{
+       height: 33px; 
+       width: 200px; 
+       border-radius: 12px;
+       text-transform: uppercase;
+    }
+    #btn3{
+      background-color: rgb(129, 238, 101);
+      border-radius: 14px; 
+      border: none; 
+      height: 33px; 
+      width: 200px; 
+    }
+    .btn{
+      margin-right: 5px;
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <button id="btn1" onClick="
+  cartQuantity++; 
+  document.querySelector('#cart-summary').innerText = `Your Bag has ${cartQuantity} items`; 
+  ">Add to Bag</button>
+
+   <button id="btn2" onclick="
+   cartQuantity --; 
+   document.querySelector('#cart-summary').innerText = `Your Bag has ${cartQuantity} items`; 
+   "><i class="fa-solid fa-heart btn"></i>move to whislist</button>
+
+   <button id="btn3" onClick="
+   cartQuantity += 2; 
+   document.querySelector('#cart-summary').innerText=`Your Bag has ${cartQuantity} items`;
+   ">Add 1+1 Sale Item</button>
+
+   <h1 id="cart-summary"></h1>
+
+   <script>
+    let cartQuantity = 0; 
+    document.querySelector('#cart-summary').innerText = `Your Bag has ${cartQuantity} items`; 
+   </script>
+</body>
+</html>
